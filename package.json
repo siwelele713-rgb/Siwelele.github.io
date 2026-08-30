@@ -1,0 +1,7 @@
+{
+  "name": "balance-and-hustle",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
