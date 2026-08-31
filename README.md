@@ -1,5 +1,3 @@
-# Siwelele.github.io
-This is for the best
 <!DOCTYPE html>
 <html lang="en">
 <head>
